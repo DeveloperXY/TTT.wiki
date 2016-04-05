@@ -11,7 +11,7 @@ You will need to setup a Node.js server.
 
 3. From the command line, run the `ipconfig` command; write down your localhost server's IP address.
 
-4. In the `Constants` class, modify the server's credentials according to your local configuration:
+4. In the `gameutils.Constants` class, modify the server's credentials according to your local configuration:
 
         public class Constants {
             public static final String SERVER_IP = "YOUR_SERVER_IP"; // 192.168
