@@ -18,3 +18,5 @@ You will need to setup a Node.js server.
             public static final String SERVER_PORT = "SERVER_PORT";  // :3000
             public static final String SERVER_IP_ADDRESS = String.format("http://%s:%s", SERVER_IP, SERVER_PORT);
         }
+
+5. Finally, make sure to **disable** all the firewalls on your machine.
