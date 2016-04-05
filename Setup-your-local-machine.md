@@ -20,3 +20,7 @@ You will need to install Node.js & setup a server.
         }
 
 5. Finally, make sure to **disable** all the firewalls on your machine.
+
+6. Get the server code from here: [TicSocketToe](https://github.com/akramsaouri/TicSocketToe)
+
+7. Browse to the home directory, & run `node app`.
