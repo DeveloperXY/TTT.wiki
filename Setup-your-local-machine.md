@@ -1,6 +1,6 @@
 # How to setup:
 
-You will need to setup a Node.js server.
+You will need to install Node.js & setup a server.
 
 1. Create a **WLAN**:
 
