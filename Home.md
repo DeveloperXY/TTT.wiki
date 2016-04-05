@@ -1,0 +1,1 @@
+This Android game uses real-time data communication, via [Socket.io](http://socket.io/).
